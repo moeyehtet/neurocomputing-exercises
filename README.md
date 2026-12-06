@@ -6,3 +6,4 @@
 4. Linear Classification
 5. Multiple Linear Regression & Softmax Classification
 6. Cross-Validation and Regularization
+7. Multi-layer Perceptron
